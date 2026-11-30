@@ -4204,3 +4204,72 @@ body {
         font-size: 9px;
     }
 }
+
+/* =========================================
+   SERVICE MARQUEE - MOBILE OPTIMIZATION
+   Desktop design remains unchanged
+========================================= */
+
+@media (max-width: 700px) {
+
+    /* Service cards size */
+    .service-visual-card,
+    .web-card,
+    .video-card,
+    .design-card,
+    .editing-card,
+    .prompt-card,
+    .social-card {
+        width: 190px !important;
+        height: 190px !important;
+        flex-shrink: 0;
+    }
+
+    /* Space between cards */
+    .marquee-group {
+        gap: 12px;
+        padding-right: 12px;
+    }
+
+    /* Image area */
+    .card-visual {
+        flex: 1;
+        min-height: 0;
+    }
+
+    .card-visual img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Text area */
+    .service-card-info {
+        min-height: 72px;
+        padding: 8px 10px;
+    }
+
+    /* Small category text */
+    .service-card-info span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    /* Service title */
+    .service-card-info h2 {
+        font-size: 15px;
+        margin-bottom: 3px;
+    }
+
+    /* Description */
+    .service-card-info p {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    /* Scroll note */
+    .marquee-note {
+        font-size: 8px;
+        gap: 8px;
+    }
+}
