@@ -588,25 +588,26 @@ body.modal-open {
     padding: 100px 5%;
     background: var(--cream);
 }
-
 .process-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    margin-top: 75px;
-    position: relative;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 100%;
+    gap: 20px;
 }
-
 .process-card {
-    position: relative;
-    padding: 0 25px;
-    border-left: 1px solid #BCA894;
-    background: transparent;
-    transition: transform 0.4s ease;
+    min-width: 0;
+    width: 100%;
+    padding: 8px 4px;
+    box-sizing: border-box;
+
+    /* Restore vertical separators */
+    border-left: 1px solid rgba(165, 139, 114, 0.45);
 }
 
 .process-card:first-child {
+    padding-left: 4px;
     border-left: none;
-    padding-left: 0;
 }
 
 .process-number {
@@ -734,14 +735,6 @@ body.modal-open {
     }
 }
 
-
-/* =================================
-   13. MOBILE RESPONSIVE
-================================= */
-
-
-
-
 /* =================================
    14. REDUCED MOTION ACCESSIBILITY
 ================================= */
@@ -756,10 +749,6 @@ body.modal-open {
         transition-duration: 0.01ms !important;
     }
 }
-
-/* =================================
-   ABOUT PAGE - EDITORIAL POSTER
-================================= */
 
 /* ABOUT POSTER - REFINED SIZE */
 
@@ -1920,7 +1909,7 @@ body.modal-open {
 }
 
 .video-card {
-    width: 300px;
+    width: 500px;
     height: 260px;
 }
 
@@ -3394,17 +3383,21 @@ body {
         padding: 9px 12px;
         font-size: 11px;
     }
+.hero {
+    padding-top: 110px;
+    overflow: visible;
+}
 
-    .hero {
-        padding-top: 25px;
-    }
-
-    .hero-title {
-        font-size: clamp(38px, 10.5vw, 75px);
-        letter-spacing: -3px;
-        white-space: normal;
-        line-height: 1.05;
-    }
+.hero-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(42px, 12vw, 85px);
+    line-height: 1.15;
+    white-space: normal;
+    overflow: visible;
+    padding-top: 5px;
+    margin-top: 0;
+}
 
     .hero-content {
         grid-template-columns: 1fr;
@@ -4272,4 +4265,113 @@ body {
         font-size: 8px;
         gap: 8px;
     }
+}
+
+/* ABOUT POSTER - MOBILE FIX */
+
+@media (max-width: 600px) {
+
+    .about-poster-section {
+        width: 100%;
+        padding: 20px 3% 25px;
+        margin-top: 0;
+        overflow: visible;
+    }
+
+    .about-poster {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+        object-position: center top;
+        display: block;
+    }
+
+}
+
+/* ABOUT PAGE - FIXED NAVBAR SPACING */
+
+@media (max-width: 600px) {
+
+    .about-poster-section {
+        padding-top: 105px;
+    }
+
+}
+
+/* =========================================
+   SERVICES PAGE - MOBILE RESPONSIVE FIX
+   SHAGUFTA SABA
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* SERVICES SECTION - NAVBAR SPACING */
+
+    .marquee-services {
+        padding-top: 105px;
+    }
+
+
+    /* HOW IDEAS TAKE SHAPE */
+
+    .process {
+        padding: 60px 3%;
+        overflow: hidden;
+    }
+
+    .process-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 7px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .process-card {
+        min-width: 0;
+        width: 100%;
+        padding: 8px 4px;
+        box-sizing: border-box;
+    }
+
+    .process-card:first-child {
+        padding-left: 4px;
+    }
+
+    .process-number {
+        font-size: clamp(24px, 7vw, 34px);
+        margin-bottom: 15px;
+    }
+
+    .process-card h3 {
+        font-size: clamp(8px, 2.3vw, 11px);
+        letter-spacing: 0.3px;
+        margin-bottom: 9px;
+        white-space: nowrap;
+    }
+
+    .process-card p {
+        font-size: clamp(8px, 2vw, 10px);
+        line-height: 1.5;
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+}
+/* SERVICES - MOBILE SPACING FIX */
+
+@media (max-width: 768px) {
+
+    .marquee-services {
+        padding-top: 145px !important;
+        overflow: hidden;
+    }
+
+    .marquee-heading {
+        margin-top: 0;
+        padding-top: 0;
+    }
+
 }
