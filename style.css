@@ -4375,3 +4375,81 @@ body {
     }
 
 }
+/* MOBILE - VISUAL SECTION GAP FIX */
+
+@media (max-width: 768px) {
+
+    .visual-video-section {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 7;
+        margin: 0 0 75px !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .visual-video-section .showcase-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .visual-video-section {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 7;
+
+        margin-top: 30px !important;
+        margin-bottom: 75px !important;
+
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .visual-video-section .showcase-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+}
+/* =========================================
+   VISUAL SHOWCASE - FINAL DESKTOP & MOBILE SPACING
+========================================= */
+
+/* DESKTOP VIEW */
+@media (min-width: 769px) {
+
+    .visual-video-section {
+        margin-top: 0 !important;
+        margin-bottom: 90px !important;
+        padding: 0 !important;
+    }
+
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    .visual-video-section {
+        margin-top: 30px !important;
+        margin-bottom: 75px !important;
+        padding: 0 !important;
+        aspect-ratio: 16 / 7;
+        overflow: hidden !important;
+    }
+
+    .visual-video-section .showcase-video {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+    }
+
+}
